@@ -71,5 +71,5 @@
 </div>
 
 ## Projects
-- Detection Lab
+- Wazuh Home Detection Lab
 
