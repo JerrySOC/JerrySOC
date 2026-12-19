@@ -72,4 +72,4 @@
 
 ## Projects
 - Detection Lab
-- SOC Automation Project
+
