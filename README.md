@@ -54,9 +54,12 @@
 
 #### SIEM
 <div>
-  <img src="https://img.shields.io/badge/-Wazuh-00B140?&style=for-the-badge&logo=Wazuh&logoColor=white" />
-
+  <a href="https://github.com/JerrySOC/Wazuh-Home-Detection-Lab">
+    <img src="https://img.shields.io/badge/-Wazuh-00B140?&style=for-the-badge&logo=Wazuh&logoColor=white" alt="Wazuh Repository" />
+  </a>
 </div>
+
+
 
 ## Certifications
 
